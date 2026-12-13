@@ -20,7 +20,7 @@ body { margin:0; color:var(--paper); background:var(--ink); font-family:Inter,Ar
     border: 1px solid var(--red-light);
     color: var(--red-light);
     font-family: Georgia, serif;
-    font-size: 1.4rem;
+    font-size: 2.0rem;
 }
 .site-nav { display:flex; gap:24px; }
 .site-nav a { color:var(--paper-dark); text-decoration:none; font-size:.68rem; text-transform:uppercase; letter-spacing:.12em; transition:color .2s; }
